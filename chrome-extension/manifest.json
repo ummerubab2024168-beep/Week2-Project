@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "My Atelier Tasks",
+  "version": "1.0",
+  "description": "Quick access to your task list from your browser.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://byrbuhajngwnqhycnhus.supabase.co/*"
+  ]
+}
